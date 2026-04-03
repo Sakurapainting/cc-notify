@@ -1,0 +1,17 @@
+# Secrets and local config
+.env
+.env.*
+*.local
+*.secret
+
+# Local runtime and logs
+*.log
+*.tmp
+*.bak
+
+# OS artifacts
+Thumbs.db
+.DS_Store
+
+# Never publish local Claude home data
+.claude/
